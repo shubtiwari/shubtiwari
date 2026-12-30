@@ -73,7 +73,7 @@ ${card.map(([k, v]) => `  <tr><td><b>${k}</b></td><td>${html(v)}</td></tr>`).joi
 ## 📊 STATS
 
 \`\`\`text
-${skillBars(g.skills)}
+${skillBars(p.skills)}
 \`\`\`
 
 ---

@@ -1,5 +1,5 @@
 {
-  "design": "wave",
+  "design": "ironman",
   "name": "Shubham Tiwari",
   "username": "shubtiwari",
   "disciplines": [
@@ -56,6 +56,34 @@
     ],
     "workflow": "AI-assisted, test-first, scope before code"
   },
+  "skills": [
+    {
+      "name": "React",
+      "level": 10
+    },
+    {
+      "name": "JavaScript",
+      "level": 9
+    },
+    {
+      "name": "UI / UX",
+      "level": 8
+    },
+    {
+      "name": "Testing",
+      "level": 7
+    },
+    {
+      "name": "Flutter",
+      "level": 6,
+      "learning": true
+    },
+    {
+      "name": "System design",
+      "level": 5,
+      "learning": true
+    }
+  ],
   "work": [
     {
       "emoji": "💸",
@@ -166,34 +194,6 @@
       "PLAYER CLASS: FRONTEND + MOBILE",
       "SPECIAL MOVE: FIGMA TO PIXEL-PERFECT UI",
       "PRESS START TO CONTINUE..."
-    ],
-    "skills": [
-      {
-        "name": "React",
-        "level": 10
-      },
-      {
-        "name": "JavaScript",
-        "level": 9
-      },
-      {
-        "name": "UI / UX",
-        "level": 8
-      },
-      {
-        "name": "Testing",
-        "level": 7
-      },
-      {
-        "name": "Flutter",
-        "level": 6,
-        "learning": true
-      },
-      {
-        "name": "System design",
-        "level": 5,
-        "learning": true
-      }
     ],
     "multiplayer": "Looking for a co-op partner? Ask me about **React**, **hybrid Flutter apps**, **fintech UX**, or **AI-assisted development**. Hit any button above to join the party."
   }

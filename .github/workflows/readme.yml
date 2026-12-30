@@ -10,7 +10,7 @@ on:
         description: Design to use
         type: choice
         # Add new designs here so they show up in the dropdown.
-        options: [game, wave]
+        options: [game, spiderman, ironman, strange, wave]
 
 permissions:
   contents: write
@@ -29,7 +29,7 @@ jobs:
           DESIGN: ${{ inputs.design }}
       - name: Commit if changed
         run: |
-          git add README.md profile.json
+          git add README.md profile.json assets
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
