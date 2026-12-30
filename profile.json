@@ -1,23 +1,42 @@
 {
-  "design": "minimal",
-
+  "design": "terminal",
   "name": "Shubham Tiwari",
   "username": "shubtiwari",
-  "disciplines": ["Frontend", "Mobile", "Fintech"],
+  "disciplines": [
+    "Frontend",
+    "Mobile",
+    "Fintech"
+  ],
   "taglines": [
     "Building payment collection products at Jodo",
     "React • Flutter • Hybrid apps",
     "Shipping fast with AI-assisted workflows",
     "Turning Figma designs into pixel-perfect UI"
   ],
-  "colors": { "primary": "0891b2", "secondary": "7c3aed" },
-
+  "colors": {
+    "primary": "0891b2",
+    "secondary": "7c3aed"
+  },
   "links": [
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/stiwariiii", "color": "0A66C2", "logo": "linkedin" },
-    { "label": "X", "url": "https://x.com/stiwariiii", "color": "000000", "logo": "x" },
-    { "label": "Email", "url": "mailto:st.shubtiwari@gmail.com", "color": "EA4335", "logo": "gmail" }
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/stiwariiii",
+      "color": "0A66C2",
+      "logo": "linkedin"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/stiwariiii",
+      "color": "000000",
+      "logo": "x"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:st.shubtiwari@gmail.com",
+      "color": "EA4335",
+      "logo": "gmail"
+    }
   ],
-
   "about": [
     "I'm a software engineer in **Bengaluru 🇮🇳** working at **[Jodo](https://www.jodopay.com/)**, building **Collect**, which helps businesses collect payments through mandates and payment links.",
     "I work across a **hybrid stack**: one React app that runs in the browser and inside a Flutter shell on Android and iOS. I care about clean UI, sensible UX, and code that's easy to change later."
@@ -25,40 +44,110 @@
   "facts": {
     "location": "Bengaluru, India",
     "role": "Software Engineer @ Jodo",
-    "focus": ["Fintech", "Hybrid apps", "Design systems", "Product engineering"],
-    "learning": ["Flutter internals", "System design"],
+    "focus": [
+      "Fintech",
+      "Hybrid apps",
+      "Design systems",
+      "Product engineering"
+    ],
+    "learning": [
+      "Flutter internals",
+      "System design"
+    ],
     "workflow": "AI-assisted, test-first, scope before code"
   },
-
   "work": [
-    { "emoji": "💸", "title": "Payment collections", "text": "mandate creation, payment links, merchant onboarding and KYC flows" },
-    { "emoji": "🖥️", "title": "Responsive desktop experience", "text": "a full desktop layout for a mobile-first app" },
-    { "emoji": "🔐", "title": "QR login for desktop", "text": "a WhatsApp-Web-style \"scan to log in\" flow with device linking, reCAPTCHA and browser fingerprinting" },
-    { "emoji": "📱", "title": "Flutter ↔ web bridge", "text": "native features (QR scanner, location, permissions) exposed to the web app through JS handlers" },
-    { "emoji": "📊", "title": "Product analytics", "text": "MoEngage event tracking across web and native" },
-    { "emoji": "🧪", "title": "Quality", "text": "Vitest unit tests, plus Playwright end-to-end tests for every main flow" }
+    {
+      "emoji": "💸",
+      "title": "Payment collections",
+      "text": "mandate creation, payment links, merchant onboarding and KYC flows"
+    },
+    {
+      "emoji": "🖥️",
+      "title": "Responsive desktop experience",
+      "text": "a full desktop layout for a mobile-first app"
+    },
+    {
+      "emoji": "🔐",
+      "title": "QR login for desktop",
+      "text": "a WhatsApp-Web-style \"scan to log in\" flow with device linking, reCAPTCHA and browser fingerprinting"
+    },
+    {
+      "emoji": "📱",
+      "title": "Flutter ↔ web bridge",
+      "text": "native features (QR scanner, location, permissions) exposed to the web app through JS handlers"
+    },
+    {
+      "emoji": "📊",
+      "title": "Product analytics",
+      "text": "MoEngage event tracking across web and native"
+    },
+    {
+      "emoji": "🧪",
+      "title": "Quality",
+      "text": "Vitest unit tests, plus Playwright end-to-end tests for every main flow"
+    }
   ],
-
   "stack": [
     {
       "group": "Web",
-      "items": { "js": "JavaScript", "ts": "TypeScript", "react": "React", "redux": "Redux", "materialui": "Material UI", "vite": "Vite", "html": "HTML", "css": "CSS" }
+      "items": {
+        "js": "JavaScript",
+        "ts": "TypeScript",
+        "react": "React",
+        "redux": "Redux",
+        "materialui": "Material UI",
+        "vite": "Vite",
+        "html": "HTML",
+        "css": "CSS"
+      }
     },
     {
       "group": "Mobile & backend",
-      "items": { "flutter": "Flutter", "dart": "Dart", "androidstudio": "Android Studio", "nodejs": "Node.js", "graphql": "GraphQL", "postgres": "PostgreSQL", "mysql": "MySQL" }
+      "items": {
+        "flutter": "Flutter",
+        "dart": "Dart",
+        "androidstudio": "Android Studio",
+        "nodejs": "Node.js",
+        "graphql": "GraphQL",
+        "postgres": "PostgreSQL",
+        "mysql": "MySQL"
+      }
     },
     {
       "group": "Tools",
-      "items": { "git": "Git", "github": "GitHub", "githubactions": "GitHub Actions", "docker": "Docker", "vitest": "Vitest", "figma": "Figma", "vscode": "VS Code" }
+      "items": {
+        "git": "Git",
+        "github": "GitHub",
+        "githubactions": "GitHub Actions",
+        "docker": "Docker",
+        "vitest": "Vitest",
+        "figma": "Figma",
+        "vscode": "VS Code"
+      }
     }
   ],
   "extraTools": [
-    { "label": "Playwright", "color": "2EAD33", "logo": "playwright" },
-    { "label": "Claude Code", "color": "D97757", "logo": "claude" },
-    { "label": "MoEngage", "color": "0055FF" }
+    {
+      "label": "Playwright",
+      "color": "2EAD33",
+      "logo": "playwright"
+    },
+    {
+      "label": "Claude Code",
+      "color": "D97757",
+      "logo": "claude"
+    },
+    {
+      "label": "MoEngage",
+      "color": "0055FF"
+    }
   ],
-
-  "stats": ["overview", "languages", "streak", "activity"],
+  "stats": [
+    "overview",
+    "languages",
+    "streak",
+    "activity"
+  ],
   "quote": "Build products that solve real problems. Automate the rest."
 }
