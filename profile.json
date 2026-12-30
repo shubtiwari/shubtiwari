@@ -1,5 +1,5 @@
 {
-  "design": "minimal",
+  "design": "game",
   "name": "Shubham Tiwari",
   "username": "shubtiwari",
   "disciplines": [
@@ -60,32 +60,38 @@
     {
       "emoji": "💸",
       "title": "Payment collections",
-      "text": "mandate creation, payment links, merchant onboarding and KYC flows"
+      "text": "mandate creation, payment links, merchant onboarding and KYC flows",
+      "achievement": "Money Mover"
     },
     {
       "emoji": "🖥️",
       "title": "Responsive desktop experience",
-      "text": "a full desktop layout for a mobile-first app"
+      "text": "a full desktop layout for a mobile-first app",
+      "achievement": "Screen Shifter"
     },
     {
       "emoji": "🔐",
       "title": "QR login for desktop",
-      "text": "a WhatsApp-Web-style \"scan to log in\" flow with device linking, reCAPTCHA and browser fingerprinting"
+      "text": "a WhatsApp-Web-style \"scan to log in\" flow with device linking, reCAPTCHA and browser fingerprinting",
+      "achievement": "Portal Opener"
     },
     {
       "emoji": "📱",
       "title": "Flutter ↔ web bridge",
-      "text": "native features (QR scanner, location, permissions) exposed to the web app through JS handlers"
+      "text": "native features (QR scanner, location, permissions) exposed to the web app through JS handlers",
+      "achievement": "Bridge Builder"
     },
     {
       "emoji": "📊",
       "title": "Product analytics",
-      "text": "MoEngage event tracking across web and native"
+      "text": "MoEngage event tracking across web and native",
+      "achievement": "All-Seeing Eye"
     },
     {
       "emoji": "🧪",
       "title": "Quality",
-      "text": "Vitest unit tests, plus Playwright end-to-end tests for every main flow"
+      "text": "Vitest unit tests, plus Playwright end-to-end tests for every main flow",
+      "achievement": "Bug Slayer"
     }
   ],
   "stack": [
@@ -149,5 +155,46 @@
     "streak",
     "activity"
   ],
-  "quote": "Build products that solve real problems. Automate the rest."
+  "quote": "Build products that solve real problems. Automate the rest.",
+  "game": {
+    "class": "Frontend + Mobile Engineer",
+    "guild": "[Jodo](https://www.jodopay.com/), building **Collect** (payment collections, mandates & payment links)",
+    "specialMove": "Turning Figma designs into pixel-perfect UI",
+    "currentQuest": "Desktop QR login: scan with the app, play on the web",
+    "ticker": [
+      "NEW QUEST UNLOCKED: DESKTOP QR LOGIN",
+      "PLAYER CLASS: FRONTEND + MOBILE",
+      "SPECIAL MOVE: FIGMA TO PIXEL-PERFECT UI",
+      "PRESS START TO CONTINUE..."
+    ],
+    "skills": [
+      {
+        "name": "React",
+        "level": 10
+      },
+      {
+        "name": "JavaScript",
+        "level": 9
+      },
+      {
+        "name": "UI / UX",
+        "level": 8
+      },
+      {
+        "name": "Testing",
+        "level": 7
+      },
+      {
+        "name": "Flutter",
+        "level": 6,
+        "learning": true
+      },
+      {
+        "name": "System design",
+        "level": 5,
+        "learning": true
+      }
+    ],
+    "multiplayer": "Looking for a co-op partner? Ask me about **React**, **hybrid Flutter apps**, **fintech UX**, or **AI-assisted development**. Hit any button above to join the party."
+  }
 }

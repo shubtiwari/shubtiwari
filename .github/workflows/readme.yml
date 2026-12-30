@@ -10,7 +10,7 @@ on:
         description: Design to use
         type: choice
         # Add new designs here so they show up in the dropdown.
-        options: [wave, minimal, terminal]
+        options: [game, wave]
 
 permissions:
   contents: write

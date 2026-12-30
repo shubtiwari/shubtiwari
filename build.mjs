@@ -1,7 +1,7 @@
 // Builds README.md from profile.json using the selected design.
 //
 //   node build.mjs             build with the design set in profile.json
-//   node build.mjs minimal     switch to "minimal" (saved to profile.json) and build
+//   node build.mjs wave        switch to "wave" (saved to profile.json) and build
 //   node build.mjs --preview   write every design to previews/ to compare them
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 
@@ -21,7 +21,7 @@ async function render(design) {
 
 if (arg === "--preview") {
   mkdirSync(at("previews/"), { recursive: true });
-  for (const d of designs) writeFileSync(at(`previews/${d}.md`), await render(d));
+  for (const d of designs) writeFileSync(at(`previews/${d}.md`), (await render(d)).replaceAll('"./assets/', '"../assets/'));
   console.log(`Wrote previews/: ${designs.join(", ")}`);
 } else {
   const design = arg || profile.design;

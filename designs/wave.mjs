@@ -1,5 +1,5 @@
 // Animated gradient banner, icon grid and stats.
-import { attr, badge, linkBadge, statsWidgets, workList } from "./_shared.mjs";
+import { attr, badge, linkBadge, stackIcons, statsWidgets, workList } from "./_shared.mjs";
 
 const enc = encodeURIComponent;
 
@@ -9,9 +9,6 @@ export default function wave(p) {
   const facts = Object.entries(p.facts)
     .map(([k, v]) => `  ${k}: ${Array.isArray(v) ? `[${v.map((x) => JSON.stringify(x)).join(", ")}]` : JSON.stringify(v)},`)
     .join("\n");
-  const icons = p.stack
-    .map(({ items }) => `  <img src="https://skillicons.dev/icons?i=${Object.keys(items).join(",")}&perline=8" alt="${attr(Object.values(items).join(", "))}" />`)
-    .join("<br/>\n");
   const stats = statsWidgets(p);
 
   return `<div align="center">
@@ -48,7 +45,7 @@ ${workList(p)}
 ### 💻 Tech stack
 
 <p align="center">
-${icons}
+${stackIcons(p)}
 </p>
 
 <p align="center">
