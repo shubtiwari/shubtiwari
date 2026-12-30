@@ -1,0 +1,37 @@
+name: Build README
+
+on:
+  push:
+    branches: [main]
+    paths: [profile.json, build.mjs, "designs/**", "icons/**"]
+  workflow_dispatch:
+    inputs:
+      design:
+        description: Design to use
+        type: choice
+        # Add new designs here so they show up in the dropdown.
+        options: [wave, minimal, terminal]
+
+permissions:
+  contents: write
+
+concurrency: readme
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: node build.mjs $DESIGN
+        env:
+          DESIGN: ${{ inputs.design }}
+      - name: Commit if changed
+        run: |
+          git add README.md profile.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Build README"
+          git push
