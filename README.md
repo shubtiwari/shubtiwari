@@ -1,106 +1,87 @@
-<!-- Header Section -->
+
+<!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0891b2&height=250&section=header&text=Hi%20there,%20I'm%20Shubham!&fontSize=50&fontAlignY=38&alt="Header Banner" />
+   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,100:7c3aed&height=220&section=header&text=Shubham%20Tiwari&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Frontend%20%E2%80%A2%20Mobile%20%E2%80%A2%20Fintech&descSize=18&descAlignY=56" alt="Header" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=2500&pause=1000&center=true&vCenter=true&width=800&lines=Building+Fintech+Products+at+Jodo;React;Passionate+about+Developer+Tools" />
-</div>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=0891B2&center=true&vCenter=true&width=720&lines=Building+payment+collection+products+at+Jodo;React+%E2%80%A2+Flutter+%E2%80%A2+Hybrid+apps;Shipping+fast+with+AI-assisted+workflows;Turning+Figma+designs+into+pixel-perfect+UI" alt="Typing" />
 
-<div align="center">
-  <p><b>Software Engineer based in Bengaluru, India 🇮🇳</b></p>
-  <p>Passionate about building scalable products, solving real-world problems, and creating exceptional user experiences.</p>
-</div>
-
-
-
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/stiwariiii" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.twitter.com/stiwariiii" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
-  <a href="mailto:st.shubtiwari@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=shubtiwari&label=Profile+Views&color=0891b2&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/shubtiwari?style=for-the-badge" alt="Followers" />
+  <p>
+    <a href="https://www.linkedin.com/in/stiwariiii"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+    <a href="https://www.twitter.com/stiwariiii"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
+    <a href="mailto:st.shubtiwari@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+    <img src="https://komarev.com/ghpvc/?username=shubtiwari&label=views&color=0891b2&style=flat-square" />
+  </p>
 </div>
 
 ---
 
-### 🚀 About Me
+### 👋 About me
 
-Currently working at **[Jodo](https://www.jodopay.com/)**, where I contribute to payment collections, mandates, merchant onboarding, analytics, and customer-facing fintech products used by thousands of users.
+I'm a software engineer in **Bengaluru 🇮🇳** working at **[Jodo](https://www.jodopay.com/)**, building **Collect**: a product that helps businesses collect payments through mandates and payment links.
 
-- 🔭 **Currently building:** Robust fintech products and scalable SaaS platforms.
-- 🌱 **Currently learning:** Flutter & System Design.
-- 💡 **Interests:** Product Engineering, Fintech, SaaS architecture, and AI.
+I work across a **hybrid stack**: a React web app that runs both in the browser and inside a Flutter shell on Android and iOS. I care about clean UI, sensible UX, and code that's easy to change later.
 
----
-
-### 💻 Tech Stack
-
-| Frontend Architecture & UI | Backend & Databases | Infrastructure & Tools |
-| :--- | :--- | :--- |
-| <img src="https://skillicons.dev/icons?i=js" width="20" /> JavaScript <br><img src="https://skillicons.dev/icons?i=ts" width="20" /> TypeScript <br><img src="https://skillicons.dev/icons?i=react" width="20" /> React <br><img src="https://skillicons.dev/icons?i=vite" width="20" /> Vite <br><img src="https://skillicons.dev/icons?i=html" width="20" /> HTML5 & CSS3 | <img src="https://skillicons.dev/icons?i=nodejs" width="20" /> Node.js <br><img src="https://skillicons.dev/icons?i=graphql" width="20" /> GraphQL <br><img src="https://skillicons.dev/icons?i=postgres" width="20" /> PostgreSQL <br><img src="https://skillicons.dev/icons?i=mysql" width="20" /> MySQL | <img src="https://skillicons.dev/icons?i=docker" width="20" /> Docker <br><img src="https://skillicons.dev/icons?i=githubactions" width="20" /> GitHub Actions <br><img src="https://skillicons.dev/icons?i=git" width="20" /> Git <br><img src="https://skillicons.dev/icons?i=github" width="20" /> GitHub |
-
----
-
-## 📈 GitHub Analytics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shubtiwari&show_icons=true&theme=transparent&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=shubtiwari&theme=transparent&hide_border=true" alt="Streak Stats" />
-</p>
-
-<p align="center">
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubtiwari&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
-</p>
+```js
+const shubham = {
+  location: "Bengaluru, India",
+  role: "Software Engineer @ Jodo",
+  focus: ["Fintech", "Hybrid apps", "Design systems", "Product engineering"],
+  learning: ["Flutter internals", "System design"],
+  workflow: "AI-assisted, test-first, scope before code",
+};
+```
 
 ---
 
-## 📊 Contribution Activity
+### 🛠️ What I've been building
+
+- 💸 **Payment collections:** mandate creation, payment links, merchant onboarding and KYC flows
+- 🖥️ **Responsive desktop experience:** taking a mobile-first app to a full desktop web layout
+- 🔐 **QR login for desktop:** a WhatsApp-Web-style "scan to log in" flow with device linking, reCAPTCHA and browser fingerprinting
+- 📱 **Flutter ↔ web bridge:** native features (QR scanner, location, permissions) exposed to the web app through JS handlers
+- 📊 **Product analytics:** event tracking across the web and the native app with MoEngage
+- 🧪 **Quality:** unit tests with Vitest and end-to-end tests for every main flow with Playwright
+
+---
+
+### 💻 Tech stack
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shubtiwari&theme=github-compact&hide_border=true" alt="Contribution Graph" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,redux,materialui,vite,html,css&perline=8" /><br/>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,nodejs,graphql,postgres,mysql&perline=8" /><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vitest,figma,vscode&perline=8" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/MoEngage-0055FF?style=flat-square" />
 </p>
 
 ---
 
-## 🏆 GitHub Achievements
+### 📈 GitHub stats
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shubtiwari&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=shubtiwari&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=0891b2&icon_color=7c3aed&text_color=8b949e" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=shubtiwari&layout=compact&hide_border=true&bg_color=00000000&title_color=0891b2&text_color=8b949e" />
 </p>
-
----
-
-## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/stiwariiii">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/shubtiwari">
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://twitter.com/stiwariiii">
-    <img src="https://skillicons.dev/icons?i=twitter" alt="Twitter" />
-  </a>
-  &nbsp;
-  <a href="mailto:st.shubtiwari@gmail.com">
-    <img src="https://img.icons8.com/color/96/gmail-new.png" width="48" alt="Email" />
-  </a>
+  <img src="https://streak-stats.demolab.com?user=shubtiwari&hide_border=true&background=00000000&ring=0891b2&fire=7c3aed&currStreakNum=0891b2&currStreakLabel=0891b2&sideNums=8b949e&sideLabels=8b949e&dates=8b949e&stroke=30363d" />
 </p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=shubtiwari&bg_color=00000000&color=8b949e&title_color=0891b2&line=0891b2&point=7c3aed&area=true&hide_border=true" />
+</p>
+
 
 ---
 
 <div align="center">
-
-### 💡 Favorite Quote
 
 *"Build products that solve real problems. Automate the rest."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:0891b2&height=110&section=footer" />
 
 </div>
